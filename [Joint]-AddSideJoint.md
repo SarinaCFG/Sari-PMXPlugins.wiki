@@ -1,6 +1,9 @@
 This plugin creates additional joints between rigid bodies.
 
 ![Side joints](https://media.githubusercontent.com/media/SarinaCFG/Sari-PMXPlugins/main/img/sideJointPreview.png)
+
+***
+
 1. Select rigid bodies which will be connected with joints. Selection will be split: bodies from the first half will be connected from bodies with second half.   
 ![Two chains of bones are selected](https://media.githubusercontent.com/media/SarinaCFG/Sari-PMXPlugins/main/img/sideJoint0.png)
 2. Choose **[Joint] AddSideJoint** in plugins in the menu.
